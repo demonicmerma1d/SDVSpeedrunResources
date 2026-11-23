@@ -1,12 +1,12 @@
 Player:
-%farm%farm[446]
+%farm%farm[289]
 Farm:
 %favorite%favorite
 Favorite:
-[StardropTea][446]
+[StardropTea][289]
 
 Chickens:
-}[688]@@@@@@¦
-}[690]¦
+}@@@@@@¦
+}[688][690]¦
 #OpenedSewer}
 [808]#$v 6 false 

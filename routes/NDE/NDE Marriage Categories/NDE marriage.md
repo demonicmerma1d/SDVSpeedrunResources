@@ -85,7 +85,7 @@ Note: House should be upgraded between the first and second day.
 - If it is raining, exhaust to near 0 energy and run inside at 9am to gift him the items.
 
 ## Krobus
-- Does not fit this basic pattern route wise, see the seperate route [here](/routes/NDE%20krobus.md).
+- Does not fit this basic pattern route wise, see the seperate route [here](NDE%20Krobus.md).
 
 ## Player Marriage
 - This is a multiplayer exclusive catagory, see [here](NDE-Glitched%20Player%20Marriage.md)

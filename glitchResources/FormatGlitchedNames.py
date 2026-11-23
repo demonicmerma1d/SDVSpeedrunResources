@@ -22,6 +22,15 @@ def getValidItemsToQualify() -> None:
         data = json.load(f)
         validQualifiers = set(data.keys())
 
+global unQualifyDict
+unQualifyDict = dict()
+def readUnQualifyData() -> None:
+    global unQualifyDict
+    with open(r'glitchResources/ItemData/unQualify.json','r',encoding='utf-8') as f:
+        raw = json.load(f)
+    unQualifyDict = {key:set(value) for key,value in raw.items()}
+
+
 def updateWidths(language:str = 'zh') -> None:
     if not language in {"ru","pt","es","de","fr","it","tr","hu","en","zh","ja","ko"}:
         raise Exception(f'{language} is not a supported language by stardew.')
@@ -208,30 +217,50 @@ def addNewlines(text:str) -> str:
     text = re.sub(r'All ',r'all\n ',text,flags=re.IGNORECASE) #theoretically could catch undeclared variables but thats a future problem
     text = re.sub(r' All',r' \nall',text,flags=re.IGNORECASE)
     text = re.sub(r' \. ',r' \n\.\n ',text)
-    def _statReduction(commandMatch:re.Match[str]) -> str: #numbering is unneeded here
-        return commandMatch.group(1)
 
-    text = re.sub(r'(incrementstat [^ ]+) \s*1[^\d]',_statReduction,text,flags=re.IGNORECASE)
+    text = re.sub(r'(incrementstat [^ ]+) \s*1[^\d]',r'\1',text,flags=re.IGNORECASE)
 
     text = re.sub(r'UndergroundMine',r'undergroundMine\n',text,flags=re.IGNORECASE)
     text = re.sub(r'VolcanoDungeon',r'volcanodungeon\n',text,flags=re.IGNORECASE)
 
-    def _numberNewlines(commandMatch:re.Match[str]) -> str:
-        t = commandMatch.groups()
-        return f' \n{commandMatch.group(2)}{commandMatch.group(3)}\n ' if commandMatch.group(5).endswith(' ') else f' \n{commandMatch.group(2)}{commandMatch.group(3)}\n'
-
-    text = re.sub(r'(?<!(iteM|emid|buff)) (-|)(\d+(|\.\d+))(| )',_numberNewlines,text,flags=re.IGNORECASE)
+    text = re.sub(r'(?<!(iteM|emid|buff)) (-|)(\d+(\.\d+|))',r' \n\2\3\n',text,flags=re.IGNORECASE)
     return text
 
 def qualifyItems(text:str) -> str:
     #AddItem commands for objects that keep functionality with non-functional itemid qualifiers
     #Example: %action additem 74%% -> %action additem (\n)74%%
+    
+    #removing unneeded qualifiers
+    text = re.sub(r'(\(([OM]|T(R|))\))([^ %#\[\]]+)',r'\4',text) #garenteed unqualified
+    text = re.sub(r'\(P\)(998|999)(\Z|[%# \n\]])',r'\1\2',text) # (P) has a small enough number to whitelist
+    text = re.sub(r'((\(WP|FL)\))(More(Walls:\d{1,2}|Floors:[0-8]))',r'\3',text) # whitelist for wallpaper/floors
+
+    tempReplacements = [('BC','J'),('WP','K'),('FL','L')]
+
+    for old,new in tempReplacements:
+        text = text.replace(fr'({old})',fr'({new})')
+    text = re.sub(r'\(([^FWBHSJKL]{,1}|[\s\S]{2,})\)',r'(\n)',text) # replacing invalid fake item types with newline
+    for old,new in tempReplacements:
+        text = text.replace(fr'({new})',fr'({old})')
+
+    def _unQualifyItems(commandMatch:re.Match[str]) -> str:
+        if commandMatch.group(1) not in unQualifyDict:
+            return commandMatch.group(0)
+        if commandMatch.group(2).strip() not in unQualifyDict[commandMatch.group(1)]:
+            return commandMatch.group(0)
+        return commandMatch.group(2)
+
+    text = re.sub(r'\(([^\n]*?)\)([^ #%\[\]]+)',_unQualifyItems,text)
+
     def _qualifyItem(commandMatch:re.Match[str]) -> str:
         if commandMatch.group(1) not in validQualifiers:
             return commandMatch.group(0)
         return f'additeM (\n){commandMatch.group(1)}'
 
-    return re.sub(r'additeM +([^ \(\)%\n#]*)',_qualifyItem,text)
+    text = re.sub(r'additeM +([^ \(\)%\n#]*)',_qualifyItem,text)
+
+    
+    return text
 
 phrasesOfWidth = dict()
 def getOfWidth(width):
@@ -415,7 +444,8 @@ def formatToFileDirect(inPath:str,outPath:str,verboseFormat:bool = True,lang:str
         lang - language to compile in, default is chinese(zh), other functionally language codes include japanese(ja) and english(en)."""
     updateWidths(lang)
     getValidItemsToQualify()
-    results = formatFile(inPath,verboseFormat)
+    readUnQualifyData()
+    results = formatFile(inPath,verboseFormat=verboseFormat)
     with open(outPath,'w',encoding='utf-8') as f:
         for res in results:
             f.write(res)
@@ -433,5 +463,5 @@ def transform(paste:str) -> str:
 
 if __name__ == '__main__':
 #Example code that, with a file path, prints out formatted versions
-    formatToFile(r'glitchResources/PathToFile.txt')
-    #formatFile(r'glitchResources/PathToFile.txt', verboseFormat = False)
+    #formatToFile(r'glitchResources/PathToFile.txt')
+    formatToFile(r'glitchResources/PathToFile.txt', verboseFormat = False)
