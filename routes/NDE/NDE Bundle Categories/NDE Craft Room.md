@@ -65,9 +65,13 @@ Favorite:
 ### Chickens
 - Enter Marnie's at 9am.
 - Buy all 4 chickens.
+
 `[404][406][408]#@`
+
 `}[410][412][414]¦`
+
 `}[416][418][420]¦`
+
 `}[422][398][402]¦`
 - Use the mountain warp totem and journal control for earlier movement again, and head into town.
 - Go into the Community Center, and turn everything in to the Crafts room, using the wallpapers as substitutes for their normal items.

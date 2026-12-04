@@ -39,6 +39,7 @@ Favorite:
 `}@@@@@[253]¦`
 - Drink the triple shot expresso, then sell all the ostrich eggs to Marnie.(Selling note: it is faster to sell by right clicking to halfsell followed by fullselling here)
 - Buy the rest of the chickens.
+
 `}[689][396][398]¦`
 
 `}[402][417][149]¦`

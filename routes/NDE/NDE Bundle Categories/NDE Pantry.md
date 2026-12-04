@@ -38,22 +38,30 @@ Favorite:
 ### Chickens
 - 9am enter Marnie's and place a junimo chest next to the counter.
 - Buy the first 2 chickens.
+
 `[814][254]@@@@`
+
 `}[256][258][260]@¦`
 - Place a junimo chest(have slot 9 preselected) and open it. Put the last 3 items in the inventory into it(blueberry,tomato and hot pepper).
 - Buy the 3rd chicken.
+
 `}[303][350][348]@¦`
 - Open the junimo chest again, and put in the melon, squid ink, pale ale, juice, all 16 roe and wine.
 - Buy the 4th chicken with slot 2 preselected.
+
 `[688]#$v 112 false `   
 - After the dialogue, skip the wizard cutscene that appears, and use the farm warp totem(in slot 2) as quickly as possible.
 - Run to the coop, and sell the chickens either as they come outside or for any that do not come outside, go inside the coop to sell them.
 - Run back down through the farm to Marnie's(this is why we kept the tools).
 - Place the 2nd chest after leaving the farm, and deposit your axe and scythe. Throw out every remaining item in your inventory on the way to Marnie's door.
 - Buy the remaining 4 chickens.
+
 `%favorite[24][276]`
+
 `}[SummerSquash]¦`
+
 `}[Carrot][Broccoli]¦`
+
 `}[270][272][280]¦`
 ### Turn-ins
 - Leave Marnie's and run to the Community Center through town.(Note: if there is a forage on the ground you still need as you leave in your path you can drop the carrot for it if you want a slightly higher odds of finishing, however it does lose a bit of time).
