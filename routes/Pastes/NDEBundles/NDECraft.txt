@@ -1,0 +1,12 @@
+name:
+%farm[689][396]
+farm:
+}canRead%favorite
+favorite:
+JunimoText}[709]
+
+chickens:
+[404][406][408]#@
+}[410][412][414]¦
+}[416][418][420]¦
+}[422][398][402]¦

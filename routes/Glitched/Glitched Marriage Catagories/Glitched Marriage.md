@@ -27,7 +27,7 @@ The goal of this run is to marry a specific NPC, barring the above noted cases. 
 ## The Run
 1) Setup the farmer name to be what is in the relevent candidates paste link, and the farm name to be what is in there as well(these are using dialogue extension so you are required to copy paste it in). Do not skip the introduction.
 
-2) Press Esc 2x to skip through the intro cutscenes. When robin's dialogue box starts [WSC](/glitches/Window%20Shift%20Cancel.md) to allow all the dialogue to process, close the menu and press F to skip the cutscene. If you are too fast you will not get all the items however on this scale it is unlikely. [Save skip](/glitches/Miscellaneous%20Glitches.md) at the end of the cutscene.
+2) Press Esc 2x to skip through the intro cutscenes. When robin's dialogue box starts [WSC](/glitches/Window%20Shift%20Cancel.md) to allow all the dialogue to process, close the menu and press F to skip the cutscene. If you are too fast you will not get all the items however on this scale it is unlikely. [Save Skip](/glitches/Miscellaneous%20Glitches.md#save-skipping) at the end of the cutscene.
 
 3) Blow yourself up with the 5 megabombs. Optimally(which only matters for Harvey marriage) this is playing a bomb every 1s, since a bomb has a fuse of 2s, and the player gains 1s of iframes when getting hit. You should die, you can low roll on damage sometimes however which bricks the run.
 

@@ -14,7 +14,7 @@ The goal of this run is to complete the Boiler Room(autosplit available), which 
 
 ### File Creation and Introduction
 Name the player the text in the paste.
-Watch the introduction until Robin starts saying the name(press ESC 2x to skip the start), then click the skip cutscene button. With the current paste the cutscene should [crash](/glitches/Miscellaneous%20Glitches) and autoend.
+Watch the introduction until Robin starts saying the name(press ESC 2x to skip the start), then click the skip cutscene button. With the current paste the cutscene should [crash](/glitches/Miscellaneous%20Glitches#cutscene-crashing) and autoend.
 
 ### Day 1
 1) Drink the triple shot expresso you have been given(this is faster than having a 2nd speed buff).

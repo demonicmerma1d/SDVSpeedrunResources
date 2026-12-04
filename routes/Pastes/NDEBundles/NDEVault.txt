@@ -1,0 +1,12 @@
+farmer:
+[399]%farm%farm
+farm:
+%favorite%favorite
+favorite:
+[289][289][289][289]
+
+chickens:
+}@@@@@[253]¦
+}[689][396][398]¦
+}[402][417][149]¦
+[165]#$v 112 false 
