@@ -11,12 +11,15 @@ All the pastes can be found [here](/routes/Pastes/NDEBundles/NDEVault.txt).
 
 ### File Setup
 Player:
+
 `[399]%farm%farm`
 
 Farm Name:
+
 `%favorite%favorite`
 
 Favorite:
+
 `[289][289][289][289]`
 
 ### Start

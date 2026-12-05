@@ -11,10 +11,15 @@ All the pastes can be found [here](/routes/Pastes/NDEBundles/NDECraft.txt).
 
 ### File Setup
 Player:
+
 `%farm[689][396]`
+
 Farm name:
+
 `}canRead%favorite`
+
 Favorite:
+
 `JunimoText}[709]`
 
 ### Start

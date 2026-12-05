@@ -12,12 +12,15 @@ All the pastes for this are [here](/routes/Pastes/NDEKrobus.txt).
 
 ### File Setup
 Player:
+
 `%farm%farm[289]`
 
 Farm:
+
 `%favorite%favorite`
 
 Favorite:
+
 `[StardropTea][289]`
 - Male gender, meadowlands farm, **skip** introduction.
 

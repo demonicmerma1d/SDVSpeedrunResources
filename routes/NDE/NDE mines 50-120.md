@@ -8,12 +8,15 @@ All the pastes for this are [here](/routes/Pastes/NDEmines.txt).
 
 ### File Setup
 Player:
+
 `%itemid 70 999%%`
 
 Farm:
+
 `[261][689]%favorite`
 
 Favorite:
+
 `[253][(H)32][896][]`
 
 ### Run notes:
