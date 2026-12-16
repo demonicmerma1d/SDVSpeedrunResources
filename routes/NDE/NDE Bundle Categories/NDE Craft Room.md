@@ -5,7 +5,6 @@ All the pastes can be found [here](/routes/Pastes/NDEBundles/NDECraft.txt).
 ### Important Notes
 - Run on version 1.4.
 - Chinese.
-- Male gender(saves 3 chicken fade to black and dialogues).
 - Standard farm(its convinient enough debris wise).
 - Unless otherwise stated, every transition should be using [Journal Early Control](/glitches/Miscellaneous%20Glitches.md#journal-control).
 
@@ -73,11 +72,11 @@ Favorite:
 
 `[404][406][408]#@`
 
-`}[410][412][414]¦`
+`}[410][412][414]#`
 
-`}[416][418][420]¦`
+`}[416][418][420]#`
 
-`}[422][398][402]¦`
+`}[422][398][402]#`
 - Use the mountain warp totem and journal control for earlier movement again, and head into town.
 - Go into the Community Center, and turn everything in to the Crafts room, using the wallpapers as substitutes for their normal items.
 - Timing ends on the flash after the room completes(crafts autosplit available).
