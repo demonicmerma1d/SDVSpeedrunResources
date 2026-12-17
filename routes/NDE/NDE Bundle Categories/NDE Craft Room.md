@@ -47,6 +47,7 @@ Favorite:
 - Sleep to day 5.
 
 ### 5th Spring
+- If it is raining, reset.
 - Before you leave the house, place the catalogue down.
 - The cataogue menuing is as follows:
 - Click just below the scroll bar when it is at the top, and pick the light blue with bubbles wallpaper, then scroll down for the bricks and brown steps wallpapers. See below for the 3 wallpapers.
