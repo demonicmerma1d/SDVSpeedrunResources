@@ -1,14 +1,14 @@
 # Pastes
-All the relevant pastes can be found at [this folder](/routes/pastes/NDECC/)
+All the relevant pastes can be found at [this folder](/routes/Pastes/NDECC/)
 
 # Route
 ## File Creation
 - Run on version 1.6
 - Remixed Bundles (then scroll down to prove you're not seeded)
 - Meadowlands Farm
-- Farmer name is `4][Sta%farm%farm[` - [1name](/routes/pastes/NDECC/1name.txt)
-- Farm name is `%favorite%favorite` - [2farm](/routes/pastes/NDECC/2farm.txt)
-- Favorite thing is `rdropTea][857][279]` - [3favorite](/routes/pastes/NDECC/3favorite.txt)
+- Farmer name is `4][Sta%farm%farm[` - [1name](/routes/Pastes/NDECC/01name.txt)
+- Farm name is `%favorite%favorite` - [2farm](/routes/Pastes/NDECC/02farm.txt)
+- Favorite thing is `rdropTea][857][279]` - [3favorite](/routes/Pastes/NDECC/03favorite.txt)
 - Don't skip the intro cutscene, and let Robin say the first dialogue 
 ## Day 1
 - Run to the shipping bin, and sell 4 tiger slime eggs. 
@@ -22,7 +22,7 @@ All the relevant pastes can be found at [this folder](/routes/pastes/NDECC/)
 - Chop down enough wood for a chest, and dispose of your tools.
 - Enter the town after 8am, and instant skip the CC cutscene.
 - Wait till 9am, and buy both backpack upgrades. 
-- Run to Marnie and get 2 chickens, named `¦seenJunimoNote}` and `@(BC)21@#$v 112 ` - [4chicken1](/routes/pastes/NDECC/4chicken1.txt) and [5chicken2](/routes/pastes/NDECC/5chicken2.txt)
+- Run to Marnie and get 2 chickens, named `¦seenJunimoNote}` and `@(BC)21@#$v 112 ` - [4chicken1](/routes/Pastes/NDECC/04chicken1.txt) and [5chicken2](/routes/Pastes/NDECC/05chicken2.txt)
 - Give the Wizard 4 StardropTea's, and drop the Tiger Slime Eggs and Magic Rock Candies.
 - Pause, and check the bundles.
 - - Reset if you see the Sticky Bundle, or if you see 200 Fiber in the Forest Bundle
