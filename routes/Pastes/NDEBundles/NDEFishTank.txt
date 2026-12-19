@@ -1,0 +1,22 @@
+Farmer: 
+%farm%farm[689]
+Farm:
+%favorite%favorite
+Favorite:
+[StardropTea][279]
+
+Chickens:
+¦seenJunimoNote}
+[(BC)214]#$v 112 
+
+Player renames:
+[16][20][13%farm0]
+6][145][143][699][70
+
+[15%farm1][140]
+0][142][698][701][13
+
+[14%farm9][132]
+8][715][716][717][71
+
+[156][164][734][128]
